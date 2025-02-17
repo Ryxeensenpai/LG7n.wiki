@@ -1,4 +1,6 @@
-### **Tecno Pova 4**  
+**Welcome To Tecno Pova 4 Wiki**
+
+### **What is Tecno Pova 4?**  
 
 The **Tecno Pova 4** is a powerful budget-friendly smartphone designed for gaming and entertainment. It features a **large battery**, a **smooth 90Hz display**, and a **strong processor** for lag-free performance.  
 
